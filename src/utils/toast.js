@@ -1,0 +1,15 @@
+// pop up Notification
+
+import {toast} from "react-hot-toast";
+
+export const showInfo=(message)=>{
+    toast(message,{icon:"i"});
+}
+
+export const showSuccess=(message)=>{
+    toast.success(message);
+}
+
+export const showError=(message)=>{
+    toast.error(message);
+}
